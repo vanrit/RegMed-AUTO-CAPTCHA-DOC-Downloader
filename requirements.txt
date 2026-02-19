@@ -1,0 +1,6 @@
+undetected-chromedriver
+transformers[torch]
+tqdm
+selenium
+Pillow
+python-dotenv

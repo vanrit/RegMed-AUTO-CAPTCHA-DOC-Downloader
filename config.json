@@ -1,0 +1,5 @@
+{
+  "BASE_URL": "https://lk.regmed.ru",
+  "MAX_CONCURRENT_DOWNLOADS": 3,
+  "NUM_FILES_TO_DOWNLOAD": 3
+}

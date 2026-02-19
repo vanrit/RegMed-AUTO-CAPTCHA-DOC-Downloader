@@ -1,0 +1,24 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+
+# IDE configuration files
+.idea/
+
+# Environment variables
+.env
+
+# Generated files and downloads
+captcha_images/
+downloads/
+
+# GEMINI
+GEMINI.md
+
+#PNG
+*.png
